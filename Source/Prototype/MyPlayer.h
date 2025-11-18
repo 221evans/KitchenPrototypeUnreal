@@ -27,6 +27,8 @@ public:
 	virtual void SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent) override;
 	
 private:
+	// Functions
 	void MoveForward(float Value);
 	void MoveRight(float Value);
+	
 };
